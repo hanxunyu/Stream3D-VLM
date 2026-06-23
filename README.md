@@ -1,6 +1,8 @@
 <h1 align="center">
   <img src="assets/logo.png" height="48" alt="Stream3D-VLM Logo" align="absmiddle">
   &nbsp;Stream3D-VLM: Online 3D Spatial Understanding with Incremental Geometry Priors
+  
+  <b>[ECCV 2026]</b>
 </h1>
 
 <p align="center">
