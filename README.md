@@ -48,7 +48,7 @@ https://github.com/user-attachments/assets/41888813-b040-4305-9188-ceb010ad84d1
 
 ## 📰 News
 
-- [2026-06-8] 🔥 Stream3D-VLM is accepted by ECCV 2026!
+- [2026-06-18] 🔥 Stream3D-VLM is accepted by ECCV 2026!
 - [2026-06-08] 🔥 We release [Stream3D-1M Dataset](https://huggingface.co/datasets/JonnyYu828/Stream3D-1M-Dataset) and [Stream3D-Bench](https://huggingface.co/datasets/JonnyYu828/Stream3D-Bench) in Hugging Face 🤗.
 - [2026-06-08] 🔥 We release the checkpoint of [Stream3D-VLM-4B](https://huggingface.co/JonnyYu828/Stream3D-VLM-4B) in Hugging Face 🤗.
 - [2026-06-08] 🔥 We release the training and inference code.
