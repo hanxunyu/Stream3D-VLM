@@ -1,3 +1,8 @@
+**Note:**
+Due to an error in the M-RoPE positional encoding implementation in our original inference code, we failed to detect signs of test-set leakage in our initial experimental results. After concerns were raised in a GitHub issue, we found that the model achieved unusually high scores on the Forward test set. Upon further investigation, we confirmed that an oversight in our data splitting and management process had led to the inadvertent inclusion of Forward test data in the training set.
+
+In light of this issue, we have decided to retract our paper from ECCV 2026. We will fix the inference code, thoroughly review our data splitting procedures, and ensure strict separation between the training and test sets.
+
 <h1 align="center">
   <img src="assets/logo.png" height="48" alt="Stream3D-VLM Logo" align="absmiddle">
   &nbsp;Stream3D-VLM: Online 3D Spatial Understanding with Incremental Geometry Priors
